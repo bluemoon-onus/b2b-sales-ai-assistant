@@ -1,0 +1,190 @@
+{
+  "ko": [
+    {
+      "id": "ko-mfg",
+      "company": "한빛정밀",
+      "industry": "제조업",
+      "needs": "제품홍보",
+      "keywords": "영업팀 12명, 해외 바이어 대상 이메일 비중이 높음",
+      "mode": "claude",
+      "email": "# 영업 이메일 초안\n\n---\n\n**[제목]** 한빛정밀 영업팀의 해외 바이어 커뮤니케이션 시간, 1/3로 줄이는 방법\n\n---\n\n**[본문]**\n\n한빛정밀과 같이 해외 바이어를 상대하는 제조업체라면, 영업 이메일 작성에 상당한 시간을 투자하고 계실 거 같습니다.\n\n저희 솔루션은 고객 정보만 입력하면 **8초 이내에** 맞춤형 영업 이메일을 생성해 드립니다. 기존 25분의 작성 시간을 95% 단축한 사례입니다.\n\n12명의 영업팀이라면 더욱 효과적입니다. 제안서, 콜드 아웃리치, 팔로업 시퀀스까지 다양한 콘텐츠를 순식간에 만들 수 있으며, 평균 2시간의 온보딩으로 팀원 모두 바로 활용 가능합니다.\n\n해외 바이어와의 커뮤니케이션 속도와 품질을 동시에 높이고 싶으시다면, 10분 정도의 짧은 데모를 제안드립니다.\n\n---\n\n**[CTA]**\n이번 주 금요일 15분 화상 미팅으로 실제 사례를 보여드릴 수 있을까요?",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q8. 팀원이 사용법을 익히는 데 얼마나 걸리나요?\n평균 온보딩 시간은 2시간입니다. 별도 교육 없이 바로 사용할 수 있도록 UX를 설계"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q7. 영업 이메일 외에 어떤 콘텐츠를 생성할 수 있나요?\n영업 이메일, 제안서 초안, 콜드 아웃리치 메시지, 팔로업 시퀀스, 미팅 요약"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q9. 이메일 생성 속도는 어떻게 되나요?\n고객 정보 입력 후 평균 8초 이내에 이메일 초안이 생성됩니다. 기존에 영업 담당자가 이메일 "
+        }
+      ]
+    },
+    {
+      "id": "ko-fintech",
+      "company": "페이브릿지",
+      "industry": "금융/핀테크",
+      "needs": "사례 중심 팔로업",
+      "keywords": "지난주 웨비나 참석, 파이프라인 확대에 관심",
+      "mode": "openai",
+      "email": "제목: 페이브릿지 파이프라인 확대를 위한 웨비나 후 맞춤 사례\n\n안녕하세요 페이브릿지 담당자님,\n\n핀테크 영업에서 파이프라인을 빠르게 늘리려면 개인화 이메일을 대량으로 보내야 하지만, 준비 시간이 너무 길어지는 딜레마를 겪으신 적 있으신가요?\n\n저희는 이 문제를 해결했습니다. 지난주 웨비나 참석 후 페이브릿지에 맞는 사례를 준비했습니다. 팀원이 툴 사용법을 익히는 데 2시간이 걸리고, 이메일 초안 생성 속도가 평균 8초입니다. 월 1000통을 보내도 팀원 1명이면 충분합니다.\n\n페이브릿지의 현재 이메일 아웃리치 규모와 목표를 여쭤봐도 될까요?\n\n짧은 데모를 통해 ROI를 직접 확인하시겠어요?",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q7. 영업 이메일 외에 어떤 콘텐츠를 생성할 수 있나요?\n영업 이메일, 제안서 초안, 콜드 아웃리치 메시지, 팔로업 시퀀스, 미팅 요약"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q8. 팀원이 사용법을 익히는 데 얼마나 걸리나요?\n평균 온보딩 시간은 2시간입니다. 별도 교육 없이 바로 사용할 수 있도록 UX를 설계"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q9. 이메일 생성 속도는 어떻게 되나요?\n고객 정보 입력 후 평균 8초 이내에 이메일 초안이 생성됩니다. 기존에 영업 담당자가 이메일 "
+        }
+      ]
+    },
+    {
+      "id": "ko-health",
+      "company": "메디링크",
+      "industry": "의료/헬스케어",
+      "needs": "보안/컴플라이언스 문의",
+      "keywords": "개인정보 처리 방식과 데이터 보관 위치 질문",
+      "mode": "claude",
+      "email": "# 영업 이메일 초안\n\n---\n\n**[제목]** 메디링크님의 환자 데이터 보안을 위한 솔루션 제안\n\n**[본문]**\n\n메디링크님,\n\n의료 데이터를 다루는 조직이라면 개인정보 처리와 컴플라이언스 준수가 얼마나 중요한지 충분히 아실 거라 생각합니다.\n\n저희는 GDPR, HIPAA 기준에 맞춰 고객 데이터를 EU/한국 내 보안 서버에 보관하며, 모든 통신은 엔드-투-엔드 암호화로 보호됩니다. 의료기관 100곳 이상이 현재 저희 플랫폼을 통해 환자 정보를 안전하게 관리하고 있습니다.\n\n특히 메디링크 팀의 경우, 2시간 내 별도 교육 없이 시스템을 운영할 수 있으며, 14일 무료 체험 기간에 데이터 보안 체계를 직접 검증해보실 수 있습니다.\n\n더 자세한 보안 사항과 데이터 보관 정책을 설명해드리고 싶습니다.\n\n**이번 주 15분 정도 시간을 내실 수 있으실까요?**\n\n---\n\n**[이메일 특징]**\n- ✅ 의료업계 고유 니즈(보안/컴플라이언스)로 시작\n- ✅ 구체적 기준(GDPR, HIPAA) + 사용 사례(100곳) 언급\n- ✅ 신뢰감 있는 톤 유지 (과장 없음)\n- ✅ 명확한 CTA (구체적인 액션 제안)",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q6. 무료 체험이 가능한가요?\n14일 무료 트라이얼을 제공합니다. 신용카드 등록 없이 시작할 수 있으며, 트라이얼 기간 동안 모든 기능"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q8. 팀원이 사용법을 익히는 데 얼마나 걸리나요?\n평균 온보딩 시간은 2시간입니다. 별도 교육 없이 바로 사용할 수 있도록 UX를 설계"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q7. 영업 이메일 외에 어떤 콘텐츠를 생성할 수 있나요?\n영업 이메일, 제안서 초안, 콜드 아웃리치 메시지, 팔로업 시퀀스, 미팅 요약"
+        }
+      ]
+    },
+    {
+      "id": "ko-logistics",
+      "company": "로지웨이",
+      "industry": "유통/물류",
+      "needs": "무료체험 제안",
+      "keywords": "HubSpot 사용 중, 3분기에 영업 인원 2배 확대 예정",
+      "mode": "openai",
+      "email": "제목: 로지웨이 영업팀 2배 확장에 맞춘 HubSpot 통합 이메일 자동화 무료 체험\n\n안녕하세요 로지웨이 담당자님,\n\n3분기에 영업 인원을 2배 확대하시는 계획, 새로 합류하는 인원 교육이 큰 이슈가 되실 겁니다. HubSpot을 이미 사용 중이시라면, 시스템에 익숙한 시간 안에 바로 생산성을 높일 수 있는 방법이 있습니다.\n\n저희는 HubSpot과 직접 연동되어 이메일 초안을 생성합니다. 14일 동안 모든 기능을 제한 없이 써보실 수 있고, 신용카드 등록도 필요 없습니다. 새로 합류하는 인원도 10분 안에 시스템에 적응할 수 있습니다.\n\n로지웨이의 HubSpot 사용 현황을 여쭤봐도 될까요? 맞춤 ROI를 계산해 드리겠습니다.\n\n지금 바로 14일 무료 트라이얼을 시작해 보시겠어요?",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q7. 영업 이메일 외에 어떤 콘텐츠를 생성할 수 있나요?\n영업 이메일, 제안서 초안, 콜드 아웃리치 메시지, 팔로업 시퀀스, 미팅 요약"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q6. 무료 체험이 가능한가요?\n14일 무료 트라이얼을 제공합니다. 신용카드 등록 없이 시작할 수 있으며, 트라이얼 기간 동안 모든 기능"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q9. 이메일 생성 속도는 어떻게 되나요?\n고객 정보 입력 후 평균 8초 이내에 이메일 초안이 생성됩니다. 기존에 영업 담당자가 이메일 "
+        }
+      ]
+    }
+  ],
+  "en": [
+    {
+      "id": "en-software",
+      "company": "Northwind Analytics",
+      "industry": "IT/Software",
+      "needs": "Post-Demo Custom Proposal",
+      "keywords": "Demo last Tuesday; VP of Sales asked about Salesforce integration",
+      "mode": "claude",
+      "email": "**Subject Line:**\nYour Salesforce Integration—Customized Growth Plan Inside\n\n---\n\n**Email Body:**\n\nHi [VP Name],\n\nThanks for taking the time last Tuesday. I've put together a tailored proposal based on your team's Salesforce workflow and the challenges you shared.\n\n**What stood out:** Your sales team spending hours daily on email consistency while managing CRM data gaps. We see this often—and it's exactly where our Growth plan (with native Salesforce integration) makes an impact.\n\nA similar IT company reduced domain knowledge gaps from 23 errors/month to just 2, while improving deal conversion by 7%. They recovered their investment in 3 weeks.\n\n**The fit:** Our native Salesforce connector means zero manual syncing. Full team onboarding included. 14-day free trial—no commitment.\n\nDetailed proposal attached. Happy to walk through the ROI numbers this week.\n\nBest,  \n[Your Name]\n\n**CTA:** Let's schedule 15 minutes Thursday or Friday?\n\n---\n\n**Word count:** 115 | **Tone:** Consultative, specific, action-oriented",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q3. 기존 CRM과 연동이 가능한가요?\n네, Salesforce, HubSpot, Pipedrive와 네이티브 연동을 지원합니다. AP"
+        },
+        {
+          "type": "script",
+          "preview": "### 스크립트 3: 데모 후 제안서 발송 이메일\n\n제목: [데모 날짜] 미팅 내용 정리 + 맞춤 제안\n\n안녕하세요 [담당자명]님,\n\n오늘 미팅"
+        },
+        {
+          "type": "case",
+          "preview": "### 사례 5: ERP SaaS — 제조업 버티컬 특화\n\n**회사**: E엔터프라이즈테크 (ERP 솔루션, 직원 200명)\n**도입 전 문제*"
+        }
+      ]
+    },
+    {
+      "id": "en-education",
+      "company": "Brightpath Learning",
+      "industry": "Education",
+      "needs": "Price Inquiry Reply",
+      "keywords": "Team of 15 reps, asked about annual pricing",
+      "mode": "openai",
+      "email": "Subject: Brightpath Learning: Annual Pricing for Your 15-Person Sales Team\n\nHi Brightpath Learning Team,\n\nI know how crucial it is in education sales to personalize outreach while managing time effectively. For a 15-person team, our Growth plan at 89만원/month (1,068만원/year) offers the perfect balance: each rep gets their own account, and you save 20% with annual billing.\n\nOnboarding takes just 2 hours, and emails are ready in under 8 seconds each. Your team could be up and running by next week.\n\nWould you like to see a live demo tailored to your use case?",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q9. 이메일 생성 속도는 어떻게 되나요?\n고객 정보 입력 후 평균 8초 이내에 이메일 초안이 생성됩니다. 기존에 영업 담당자가 이메일 "
+        },
+        {
+          "type": "faq",
+          "preview": "### Q8. 팀원이 사용법을 익히는 데 얼마나 걸리나요?\n평균 온보딩 시간은 2시간입니다. 별도 교육 없이 바로 사용할 수 있도록 UX를 설계"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q5. 요금제는 어떻게 구성되나요?\n월정액 SaaS 방식으로, Starter(월 29만원/5명), Growth(월 89만원/20명), E"
+        }
+      ]
+    },
+    {
+      "id": "en-construction",
+      "company": "Summit Builders",
+      "industry": "Construction/Real Estate",
+      "needs": "Industry-Specific Proposal",
+      "keywords": "Long sales cycles with many stakeholders",
+      "mode": "claude",
+      "email": "**Subject Line:** Streamlining Email Management for Summit Builders' Growing Teams\n\n---\n\nHi [Contact Name],\n\nManaging consistent client communication across multiple project teams is challenging—especially when stakeholders need alignment on messaging and timelines.\n\nWe've helped construction firms reduce email drafting time by 40% while maintaining brand consistency. Our platform integrates seamlessly with Salesforce and other CRMs your team likely uses, and we offer a Growth plan (₩890K/month for up to 20 users) with dedicated onboarding support.\n\nGiven your sales cycle, I'd suggest a 14-day free trial so your leadership team can evaluate fit before commitment.\n\nWould Thursday or Friday work for a brief 20-minute call to explore how this could work for Summit Builders?\n\nBest regards,\n[Your Name]\n\n---\n\n**Why this works:**\n- Opens with construction-specific pain point (multi-stakeholder alignment)\n- Includes concrete metric (40% reduction)\n- Addresses long sales cycles (trial option, flexible timing)\n- Specific CTA (trial + call) rather than vague next steps",
+      "sources": [
+        {
+          "type": "faq",
+          "preview": "### Q3. 기존 CRM과 연동이 가능한가요?\n네, Salesforce, HubSpot, Pipedrive와 네이티브 연동을 지원합니다. AP"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q5. 요금제는 어떻게 구성되나요?\n월정액 SaaS 방식으로, Starter(월 29만원/5명), Growth(월 89만원/20명), E"
+        },
+        {
+          "type": "script",
+          "preview": "### 스크립트 3: 데모 후 제안서 발송 이메일\n\n제목: [데모 날짜] 미팅 내용 정리 + 맞춤 제안\n\n안녕하세요 [담당자명]님,\n\n오늘 미팅"
+        }
+      ]
+    },
+    {
+      "id": "en-manufacturing",
+      "company": "Crestline Manufacturing",
+      "industry": "Manufacturing",
+      "needs": "Free Trial Offer",
+      "keywords": "Expanding into the EU market this year",
+      "mode": "openai",
+      "email": "Subject: Boost Your EU Sales Readiness — 14-Day Free Trial for Crestline\n\nHi Crestline Team,\n\nExpanding into the EU market means navigating diverse compliance and procurement requirements, and you’ll need to tailor your sales pitches accordingly — fast.\n\nWith our platform, you can generate customized emails for different stakeholders in just 20 minutes, not 4 hours. It integrates with Salesforce, so you’ll have everything you need right at your fingertips.\n\nI’d like to offer you a 14-day free trial to see how it works for your team.\n\nAre you available for a quick setup call this week?",
+      "sources": [
+        {
+          "type": "script",
+          "preview": "### 스크립트 3: 데모 후 제안서 발송 이메일\n\n제목: [데모 날짜] 미팅 내용 정리 + 맞춤 제안\n\n안녕하세요 [담당자명]님,\n\n오늘 미팅"
+        },
+        {
+          "type": "faq",
+          "preview": "### Q3. 기존 CRM과 연동이 가능한가요?\n네, Salesforce, HubSpot, Pipedrive와 네이티브 연동을 지원합니다. AP"
+        },
+        {
+          "type": "case",
+          "preview": "### 사례 3: 물류 SaaS — 대기업 영업 성공\n\n**회사**: C로지스틱스테크 (물류 최적화 솔루션, 직원 80명)\n**도입 전 문제**"
+        }
+      ]
+    }
+  ]
+}

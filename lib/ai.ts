@@ -7,9 +7,10 @@
 import Anthropic from "@anthropic-ai/sdk";
 import OpenAI from "openai";
 
-export const anthropic = new Anthropic({
-  apiKey: process.env.ANTHROPIC_API_KEY,
-});
+// 키 미존재 시에도 모듈 로드가 실패하지 않도록 — 호출 시점에만 초기화
+export function getAnthropic() {
+  return new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+}
 
 // 빌드 시 키 미존재 에러 방지 — 런타임에만 초기화
 export function getOpenAI() {

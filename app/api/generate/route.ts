@@ -1,17 +1,24 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import {
-  anthropic,
+  getAnthropic,
   getOpenAI,
   createEmbedding,
   CLAUDE_MODEL,
   OPENAI_FINETUNED_MODEL,
 } from "@/lib/ai";
 
-const supabaseAdmin = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY!
-);
+// Live generation calls paid APIs (Jina, Supabase, Claude, OpenAI).
+// Off unless NEXT_PUBLIC_LIVE_GENERATION=true; the demo shows pre-generated samples.
+const LIVE_GENERATION = process.env.NEXT_PUBLIC_LIVE_GENERATION === "true";
+
+// Created on first use so the route loads even when keys are removed
+function getSupabaseAdmin() {
+  return createClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.SUPABASE_SERVICE_ROLE_KEY!
+  );
+}
 
 const SYSTEM_PROMPT_KO = `당신은 B2B SaaS 기업의 시니어 영업 담당자입니다.
 고객 정보와 제품 자료를 바탕으로 개인화된 영업 이메일 초안을 작성하세요.
@@ -39,7 +46,7 @@ Write a personalized sales email draft based on the customer information and pro
 async function searchDocuments(query: string) {
   const embedding = await createEmbedding(query);
 
-  const { data, error } = await supabaseAdmin.rpc("match_documents", {
+  const { data, error } = await getSupabaseAdmin().rpc("match_documents", {
     query_embedding: embedding,
     match_threshold: 0.5,
     match_count: 3,
@@ -81,6 +88,13 @@ ${context}
 }
 
 export async function POST(req: NextRequest) {
+  if (!LIVE_GENERATION) {
+    return NextResponse.json(
+      { error: "Live generation is turned off in this demo." },
+      { status: 503 }
+    );
+  }
+
   try {
     const { company, industry, needs, keywords, mode, lang } = await req.json();
 
@@ -114,7 +128,7 @@ export async function POST(req: NextRequest) {
       email = completion.choices[0].message.content;
     } else {
       // 2b. Claude (기본)
-      const message = await anthropic.messages.create({
+      const message = await getAnthropic().messages.create({
         model: CLAUDE_MODEL,
         max_tokens: 1024,
         system: systemPrompt,
